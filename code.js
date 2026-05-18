@@ -88,7 +88,7 @@ function updateLocationField(issue, location) {
     throw new Error("Missing credentials. Please run setupScriptCredentials first.");
   }
 
-  const url = `https://hellofresh.atlassian.net/rest/api/3/issue/${issue}`;
+  const url = `https://companyname.atlassian.net/rest/api/3/issue/${issue}`;
 
   // Basic Auth Fix: Correct format is Base64(email:api_token)
   const rawAuthString = `${jiraEmail}:${jiraKey}`;
